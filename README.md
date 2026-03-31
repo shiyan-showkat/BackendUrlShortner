@@ -36,5 +36,5 @@ app.js
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/backend-url-shortener.git
+ git clone https://github.com/shiyan-showkat/BackendUrlShortner.git
 ```
